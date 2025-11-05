@@ -1,0 +1,19 @@
+{
+  "best_index": 42,
+  "best_params": {
+    "bootstrap": true,
+    "class_weight": "balanced",
+    "criterion": "gini",
+    "max_depth": null,
+    "max_features": "sqrt",
+    "max_samples": 0.8,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 2,
+    "min_samples_split": 2,
+    "n_estimators": 800
+  },
+  "mean_cv_accuracy": 0.9595238095238097,
+  "mean_cv_precision": 0.9476406046789633,
+  "mean_cv_recall": 0.9925925925925926,
+  "mean_cv_f1": 0.9694284031960324
+}

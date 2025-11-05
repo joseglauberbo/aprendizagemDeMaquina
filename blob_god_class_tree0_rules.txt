@@ -1,0 +1,43 @@
+|--- LOC_project <= 7268.00
+|   |--- AMW_type <= 2.23
+|   |   |--- class: 0.0
+|   |--- AMW_type >  2.23
+|   |   |--- class: 0.0
+|--- LOC_project >  7268.00
+|   |--- ATFD_type <= 13.50
+|   |   |--- NOM_type <= 3.50
+|   |   |   |--- NOM_type <= 2.50
+|   |   |   |   |--- class: 0.0
+|   |   |   |--- NOM_type >  2.50
+|   |   |   |   |--- class: 0.0
+|   |   |--- NOM_type >  3.50
+|   |   |   |--- NOA_type <= 1.50
+|   |   |   |   |--- class: 0.0
+|   |   |   |--- NOA_type >  1.50
+|   |   |   |   |--- WOC_type <= 0.36
+|   |   |   |   |   |--- NOMNAMM_project <= 11510.50
+|   |   |   |   |   |   |--- number_not_final_not_static_methods <= 3.50
+|   |   |   |   |   |   |   |--- class: 0.0
+|   |   |   |   |   |   |--- number_not_final_not_static_methods >  3.50
+|   |   |   |   |   |   |   |--- CBO_type <= 16.00
+|   |   |   |   |   |   |   |   |--- class: 1.0
+|   |   |   |   |   |   |   |--- CBO_type >  16.00
+|   |   |   |   |   |   |   |   |--- class: 1.0
+|   |   |   |   |   |--- NOMNAMM_project >  11510.50
+|   |   |   |   |   |   |--- class: 0.0
+|   |   |   |   |--- WOC_type >  0.36
+|   |   |   |   |   |--- NOM_type <= 28.50
+|   |   |   |   |   |   |--- AMWNAMM_type <= 1.05
+|   |   |   |   |   |   |   |--- class: 1.0
+|   |   |   |   |   |   |--- AMWNAMM_type >  1.05
+|   |   |   |   |   |   |   |--- AMWNAMM_type <= 3.13
+|   |   |   |   |   |   |   |   |--- class: 0.0
+|   |   |   |   |   |   |   |--- AMWNAMM_type >  3.13
+|   |   |   |   |   |   |   |   |--- class: 0.0
+|   |   |   |   |   |--- NOM_type >  28.50
+|   |   |   |   |   |   |--- AMWNAMM_type <= 2.61
+|   |   |   |   |   |   |   |--- class: 1.0
+|   |   |   |   |   |   |--- AMWNAMM_type >  2.61
+|   |   |   |   |   |   |   |--- class: 1.0
+|   |--- ATFD_type >  13.50
+|   |   |--- class: 1.0
